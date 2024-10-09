@@ -1,3 +1,5 @@
+Notes relating to my attendace of the Nexflow training I attended in Barcelona, Oct-2024
+
 # Workshop Schedule
 
 **Day 1: Getting Started with Nextflow**
